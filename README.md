@@ -61,7 +61,17 @@
 
 ## 🚀 Mis Proyectos
 
-### 👥 Proyectos en Equipo
+<table width="100%">
+  <tr><th align="left">📱 <a href="https://github.com/silvana-bast/AppIoT">AppIoT</a></th></tr>
+  <tr><td><b>Descripción:</b> Aplicación Android con gestión de usuarios contra una API propia en AWS, lectura de sensores y modo sin conexión con sincronización automática.</td></tr>
+  <tr><td><b>Tecnologías:</b> Kotlin, SQLite, PHP, MariaDB, AWS EC2, Android Studio.</td></tr>
+</table>
+
+<table width="100%">
+  <tr><th align="left">🌱 <a href="https://github.com/silvana-bast/agroconsultora">AgroConsultora</a></th></tr>
+  <tr><td><b>Descripción:</b> Aplicación web para gestionar convocatorias y solicitudes de una consultora agrícola.</td></tr>
+  <tr><td><b>Tecnologías:</b> Python, Django, HTML.</td></tr>
+</table>
 
 <table width="100%">
   <tr><th align="left">📊 <a href="https://github.com/silvana-bast/nuam-calificaciones">NUAM – Mantenedor de Calificaciones Tributarias</a></th></tr>
@@ -79,20 +89,6 @@
   <tr><th align="left">🏛️ SGR / Sistema de Gestión de Resultados</th></tr>
   <tr><td><b>Descripción:</b> Sistema web responsivo para la Ilustre Municipalidad de La Serena. Implementa prácticas de seguridad OWASP Top 10 y gestión de bases de datos relacionales.</td></tr>
   <tr><td><b>Tecnologías:</b> PHP, MySQL, CSS.</td></tr>
-</table>
-
-### 👤 Proyectos en Solitario
-
-<table width="100%">
-  <tr><th align="left">📱 <a href="https://github.com/silvana-bast/AppIoT">AppIoT</a></th></tr>
-  <tr><td><b>Descripción:</b> Aplicación Android con gestión de usuarios contra una API propia en AWS, lectura de sensores y modo sin conexión con sincronización automática.</td></tr>
-  <tr><td><b>Tecnologías:</b> Kotlin, SQLite, PHP, MariaDB, AWS EC2, Android Studio.</td></tr>
-</table>
-
-<table width="100%">
-  <tr><th align="left">🌱 <a href="https://github.com/silvana-bast/agroconsultora">AgroConsultora</a></th></tr>
-  <tr><td><b>Descripción:</b> Aplicación web para gestionar convocatorias y solicitudes de una consultora agrícola.</td></tr>
-  <tr><td><b>Tecnologías:</b> Python, Django, HTML.</td></tr>
 </table>
 
 <table width="100%">
