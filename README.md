@@ -109,6 +109,12 @@
   <tr><td><b>Tecnologías:</b> HTML, Bootstrap, JavaScript.</td></tr>
 </table>
 
+<table width="100%">
+  <tr><th align="left">🏃 <a href="https://github.com/silvana-bast/FrontEnd-SportClub-Bastida">FrontEnd SportClub</a></th></tr>
+  <tr><td><b>Descripción:</b> Página de inicio responsiva para un club deportivo, con presentación, planes disponibles y formulario de contacto.</td></tr>
+  <tr><td><b>Tecnologías:</b> HTML, CSS.</td></tr>
+</table>
+
 ---
 
 ### 📚 Aprendiendo
