@@ -65,15 +65,15 @@
 </table>
 
 <table width="100%">
-  <tr><th align="left">🏛️ SGR / Sistema de Gestión de Resultados</th></tr>
-  <tr><td><b>Descripción:</b> Sistema web responsivo para la Ilustre Municipalidad de La Serena. Implementa prácticas de seguridad OWASP Top 10 y gestión de bases de datos relacionales.</td></tr>
-  <tr><td><b>Tecnologías:</b> PHP, MySQL, CSS.</td></tr>
-</table>
-
-<table width="100%">
   <tr><th align="left">🏫 BackEnd - API RESTful</th></tr>
   <tr><td><b>Descripción:</b> Aplicación web de gestión académica escolar con control de acceso por perfiles de usuario. Expone una API RESTful documentada en Swagger con autenticación JWT. Desarrollé las APIs de Docentes y Notas.</td></tr>
   <tr><td><b>Tecnologías:</b> Python, Django, Django REST Framework, MySQL, Bootstrap 5.</td></tr>
+</table>
+
+<table width="100%">
+  <tr><th align="left">🏛️ SGR / Sistema de Gestión de Resultados</th></tr>
+  <tr><td><b>Descripción:</b> Sistema web responsivo para la Ilustre Municipalidad de La Serena. Implementa prácticas de seguridad OWASP Top 10 y gestión de bases de datos relacionales.</td></tr>
+  <tr><td><b>Tecnologías:</b> PHP, MySQL, CSS.</td></tr>
 </table>
 
 ### 👤 Proyectos en Solitario
@@ -85,9 +85,9 @@
 </table>
 
 <table width="100%">
-  <tr><th align="left">🏋️ <a href="https://github.com/silvana-bast/login-sportclub">SportClub – Login y Dashboard</a> · <a href="https://silvana-bast.github.io/login-sportclub/">Ver demo</a></th></tr>
-  <tr><td><b>Descripción:</b> Dashboard de gestión para un club deportivo con autenticación por roles (Usuario, Entrenador, Administrador), CRUD y notificaciones, conectado a una API backend.</td></tr>
-  <tr><td><b>Tecnologías:</b> HTML, Bootstrap, JavaScript.</td></tr>
+  <tr><th align="left">🌱 <a href="https://github.com/silvana-bast/agroconsultora">AgroConsultora</a></th></tr>
+  <tr><td><b>Descripción:</b> Aplicación web para gestionar convocatorias y solicitudes de una consultora agrícola.</td></tr>
+  <tr><td><b>Tecnologías:</b> Python, Django, HTML.</td></tr>
 </table>
 
 <table width="100%">
@@ -103,9 +103,9 @@
 </table>
 
 <table width="100%">
-  <tr><th align="left">🌱 <a href="https://github.com/silvana-bast/agroconsultora">AgroConsultora</a></th></tr>
-  <tr><td><b>Descripción:</b> Aplicación web para gestionar convocatorias y solicitudes de una consultora agrícola.</td></tr>
-  <tr><td><b>Tecnologías:</b> Python, Django, HTML.</td></tr>
+  <tr><th align="left">🏋️ <a href="https://github.com/silvana-bast/login-sportclub">SportClub – Login y Dashboard</a> · <a href="https://silvana-bast.github.io/login-sportclub/">Ver demo</a></th></tr>
+  <tr><td><b>Descripción:</b> Dashboard de gestión para un club deportivo con autenticación por roles (Usuario, Entrenador, Administrador), CRUD y notificaciones, conectado a una API backend.</td></tr>
+  <tr><td><b>Tecnologías:</b> HTML, Bootstrap, JavaScript.</td></tr>
 </table>
 
 ---
