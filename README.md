@@ -30,9 +30,14 @@
 **Bases de datos**
 
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
 
 **Infraestructura y herramientas**
 
+![AWS EC2](https://img.shields.io/badge/AWS%20EC2-FF9900?style=for-the-badge&logoColor=white)
+![Apache](https://img.shields.io/badge/Apache-D22128?style=for-the-badge&logo=apache&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
@@ -61,7 +66,7 @@
 <table width="100%">
   <tr><th align="left">📊 <a href="https://github.com/silvana-bast/nuam-calificaciones">NUAM – Mantenedor de Calificaciones Tributarias</a></th></tr>
   <tr><td><b>Descripción:</b> Sistema web para NUAM Exchange que gestiona calificaciones tributarias. Participé como desarrolladora backend, responsable de seguridad y Scrum Master.</td></tr>
-  <tr><td><b>Tecnologías:</b> Python, Django, React.</td></tr>
+  <tr><td><b>Tecnologías:</b> Python, Django, React, PostgreSQL.</td></tr>
 </table>
 
 <table width="100%">
@@ -80,8 +85,8 @@
 
 <table width="100%">
   <tr><th align="left">📱 <a href="https://github.com/silvana-bast/AppIoT">AppIoT</a></th></tr>
-  <tr><td><b>Descripción:</b> Aplicación móvil Android desarrollada para el ramo Aplicaciones Móviles para IoT.</td></tr>
-  <tr><td><b>Tecnologías:</b> Kotlin, Android Studio.</td></tr>
+  <tr><td><b>Descripción:</b> Aplicación Android con gestión de usuarios contra una API propia en AWS, lectura de sensores y modo sin conexión con sincronización automática.</td></tr>
+  <tr><td><b>Tecnologías:</b> Kotlin, SQLite, PHP, MariaDB, AWS EC2, Android Studio.</td></tr>
 </table>
 
 <table width="100%">
