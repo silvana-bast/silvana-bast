@@ -26,12 +26,6 @@
 </table>
 
 <table width="100%">
-  <tr><th align="left">📱 <a href="https://github.com/silvana-bast/AppIoT">AppIoT</a></th></tr>
-  <tr><td><b>Descripción:</b> Aplicación móvil Android desarrollada para el ramo Aplicaciones Móviles para IoT.</td></tr>
-  <tr><td><b>Tecnologías:</b> Kotlin, Android Studio.</td></tr>
-</table>
-
-<table width="100%">
   <tr><th align="left">🏛️ SGR / Sistema de Gestión de Resultados</th></tr>
   <tr><td><b>Descripción:</b> Sistema web responsivo para la Ilustre Municipalidad de La Serena. Implementa prácticas de seguridad OWASP Top 10 y gestión de bases de datos relacionales.</td></tr>
   <tr><td><b>Tecnologías:</b> PHP, MySQL, CSS.</td></tr>
@@ -44,6 +38,12 @@
 </table>
 
 ### 👤 Proyectos en Solitario
+
+<table width="100%">
+  <tr><th align="left">📱 <a href="https://github.com/silvana-bast/AppIoT">AppIoT</a></th></tr>
+  <tr><td><b>Descripción:</b> Aplicación móvil Android desarrollada para el ramo Aplicaciones Móviles para IoT.</td></tr>
+  <tr><td><b>Tecnologías:</b> Kotlin, Android Studio.</td></tr>
+</table>
 
 <table width="100%">
   <tr><th align="left">🏋️ <a href="https://github.com/silvana-bast/login-sportclub">SportClub – Login y Dashboard</a> · <a href="https://silvana-bast.github.io/login-sportclub/">Ver demo</a></th></tr>
