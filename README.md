@@ -12,6 +12,10 @@
   <img src="https://img.shields.io/badge/📍_Coquimbo,_Chile-5A5A5A?style=for-the-badge" alt="Coquimbo, Chile">
 </p>
 
+<p align="center">
+  📧 <b>silvana.bastida@gmail.com</b>
+</p>
+
 ---
 
 ## 👩‍💻 Sobre mí
