@@ -16,12 +16,17 @@
 
 ## 👩‍💻 Sobre mí
 
+<img align="right" width="230" src="./gatitos.svg" alt="Mis gatitos">
+
 Soy **Silvana**, desarrolladora **Full Stack** y estudiante de **Ingeniería en Informática en INACAP La Serena**.
 Antes de programar fui profesora de Química y Ciencias durante más de 12 años. De la sala de clases me traje la paciencia para depurar, el orden para documentar y las ganas de explicar las cosas de forma simple.
 
 - 🎯 Busco mi primera oportunidad en **QA / Testing**, **desarrollo Python** o **backend**
 - 🔐 Me interesan la **calidad de software** y la **ciberseguridad**
 - 🎓 Especializaciones INACAP: *Desarrollador Full Stack* · *Infraestructura TI Segura* · *Desarrollo de Aplicaciones Iniciales*
+- 🐾 Mis compañeros de código: mis dos gatitos, siempre cerca del teclado
+
+<br clear="right">
 
 ---
 
